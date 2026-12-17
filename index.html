@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B.I.O. GAME</title>
+<meta name="description" content="B.I.O. GAME — студия мобильных игр. Бум-Блоки: блок-пазл для Android.">
+<link rel="icon" href="favicon.png">
+<style>
+:root{--bg:#1F0E57;--bg2:#2A1366;--card:#2E1872;--line:rgba(255,255,255,.12);--fg:#FFFFFF;--muted:#C9C0EA;--y:#FFD23F;--p:#FF8AD1}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(120% 80% at 50% 0%,#3A1D8F 0%,var(--bg) 55%,#150A3E 100%) fixed;color:var(--fg);
+  font:16px/1.6 ui-rounded,"SF Pro Rounded","Nunito","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;min-height:100vh}
+.wrap{max-width:760px;margin:0 auto;padding:56px max(20px,env(safe-area-inset-left)) 40px max(20px,env(safe-area-inset-right))}
+.logo{text-align:center;margin-bottom:40px}
+.logo b{display:block;font-size:clamp(56px,16vw,96px);line-height:1;font-weight:800;letter-spacing:.02em;
+  background:linear-gradient(90deg,var(--y),var(--p));-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 4px 0 #2A1366)}
+.logo span{display:block;margin-top:10px;font-size:clamp(18px,5vw,24px);font-weight:700;letter-spacing:.55em;padding-left:.55em}
+.logo p{color:var(--muted);margin:18px 0 0}
+h2{font-size:14px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin:0 0 14px}
+.game{display:flex;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px}
+.game img{width:96px;height:96px;flex:none;border-radius:22px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.game h3{margin:0 0 4px;font-size:22px}
+.game p{margin:0 0 12px;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:9px 16px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px}
+.btn.main{background:linear-gradient(90deg,var(--y),var(--p));color:#2A1366}
+.btn.ghost{border:1px solid var(--line);color:var(--fg)}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+footer a{color:var(--fg)}
+@media (max-width:480px){.game{flex-direction:column;text-align:center}.btns{justify-content:center}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="logo">
+    <b>B.I.O.</b><span>GAME</span>
+    <p>Небольшая студия мобильных игр · Indie mobile games studio</p>
+  </header>
+
+  <h2>Игры · Games</h2>
+  <section class="game">
+    <img src="img/boom-blocks.png" alt="Значок игры «Бум-Блоки»">
+    <div>
+      <h3>Бум-Блоки · Boom Blocks</h3>
+      <p>Блок-пазл: ставь фигуры, собирай линии, проходи 500 уровней приключения, открывай темы и карточки.<br>
+      Block puzzle: place pieces, clear lines, beat 500 adventure levels, unlock themes and cards.</p>
+      <div class="btns">
+        <a class="btn main" href="https://play.google.com/store/apps/details?id=com.boomblocks.game">Google Play</a>
+        <a class="btn ghost" href="privacy.html">Конфиденциальность · Privacy</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 B.I.O. GAME</span>
+    <span><a href="privacy.html">Политика конфиденциальности</a> · <a href="privacy.html#en">Privacy Policy</a></span>
+  </footer>
+</div>
+</body>
+</html>
